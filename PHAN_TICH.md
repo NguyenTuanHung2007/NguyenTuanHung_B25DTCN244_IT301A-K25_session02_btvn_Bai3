@@ -66,8 +66,3 @@ So với cách lưu tất cả các giờ rồi sắp xếp:
 - Để tìm thêm **khung giờ vắng nhất** (trong các giờ có ít nhất một đơn), chỉ cần duyệt lại chính mảng `counts` gồm 24 phần tử đó (tìm `hour` có `counts[hour] > 0` và `counts[hour]` nhỏ nhất, dùng `<` để ưu tiên giờ sớm hơn nếu bằng nhau).
 - Không cần lưu thêm dữ liệu từng đơn, chỉ thêm vài biến đơn (`min_hour`, `min_count`).
 - Độ phức tạp **không thay đổi**: thời gian vẫn là **O(n)** (thêm một vòng lặp 24 bước là O(1)) và bộ nhớ phụ vẫn là **O(1)**.
-
-
-- Để tìm thêm **khung giờ vắng nhất** (trong các giờ có ít nhất một đơn), chỉ cần duyệt lại chính mảng `counts` gồm 24 phần tử đó (tìm `hour` có `counts[hour] > 0` và `counts[hour]` nhỏ nhất, dùng `<` để ưu tiên giờ sớm hơn nếu bằng nhau).
-- Không cần lưu thêm dữ liệu từng đơn, chỉ thêm vài biến đơn (`min_hour`, `min_count`).
-- Độ phức tạp **không thay đổi**: thời gian vẫn là **O(n)** (thêm một vòng lặp 24 bước là O(1)) và bộ nhớ phụ vẫn là **O(1)**.
